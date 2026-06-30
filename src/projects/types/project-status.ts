@@ -1,5 +1,5 @@
 export enum ProjectStatus {
-  PLANNED = 'PLANNED',
-  ACTIVE = 'ACTIVE',
-  COMPLETED = 'COMPLETED',
+  PLANNED = 'planned',
+  ACTIVE = 'active',
+  COMPLETED = 'completed',
 }
